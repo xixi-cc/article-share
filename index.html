@@ -34,7 +34,7 @@
     }
     </script>
 </head>
-<body>
+<body class="archive-page">
     <header class="topbar">
         <nav aria-label="主导航">
             <a href="https://xixi-cc.github.io/">学术主页</a>
@@ -51,107 +51,90 @@
                 收录我在组内文献精读分享会上讲解过的文章与分享材料，涵盖活性物质、
                 非平衡统计物理、重整化群，以及物理与人工智能交叉方向。
             </p>
-            <p>点击文章标题前往 arXiv，点击 Slides PDF 查看分享幻灯片。</p>
+            <p>标题打开分享 PDF，arXiv 打开原论文。</p>
         </section>
 
         <section id="archive" aria-labelledby="archive-title">
-            <h2 id="archive-title">文章归档</h2>
+            <div class="archive-tools">
+                <h2 id="archive-title">文章归档</h2>
+                <div hidden id="filter">
+                    <output aria-live="polite"></output>
+                    <input type="search" aria-label="搜索归档标题或日期" placeholder="搜索标题或日期">
+                </div>
+            </div>
+            <p id="empty" hidden>未找到匹配的分享，试试其他标题或年份。</p>
             <div class="paper-list">
             <!-- BEGIN GENERATED PAPERS -->
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2026-09-15">2026.09.15</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/2512.01868" target="_blank" rel="noreferrer">The Mean-Field Dynamics of Transformers <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="The Mean-Field Dynamics of Transformers/文献分享_20260915_The Mean-Field Dynamics of Transformers.pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="The Mean-Field Dynamics of Transformers/文献分享_20260915_The Mean-Field Dynamics of Transformers.pdf" target="_blank" rel="noopener" aria-label="The Mean-Field Dynamics of Transformers（分享 PDF）">The Mean-Field Dynamics of Transformers</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/2512.01868" target="_blank" rel="noreferrer" aria-label="arXiv 原文：The Mean-Field Dynamics of Transformers">arXiv ↗</a>
                 </article>
 
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2026-06-21">2026.06.21</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/2202.11737" target="_blank" rel="noreferrer">Renormalization Group Flow as Optimal Transport <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="Renormalization Group Flow as Optimal Transport/文献分享_20260621_Renormalization Group Flow asOptimal Transport.pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="Renormalization Group Flow as Optimal Transport/文献分享_20260621_Renormalization Group Flow asOptimal Transport.pdf" target="_blank" rel="noopener" aria-label="Renormalization Group Flow as Optimal Transport（分享 PDF）">Renormalization Group Flow as Optimal Transport</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/2202.11737" target="_blank" rel="noreferrer" aria-label="arXiv 原文：Renormalization Group Flow as Optimal Transport">arXiv ↗</a>
                 </article>
 
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2026-04-03">2026.04.03</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/2603.19312" target="_blank" rel="noreferrer">LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="LeWorldModel Stable End-to-End Joint-Embedding Predictive Architecture from Pixels/文献汇报_20260403_leaworldmodel.pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="LeWorldModel Stable End-to-End Joint-Embedding Predictive Architecture from Pixels/文献汇报_20260403_leaworldmodel.pdf" target="_blank" rel="noopener" aria-label="LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels（分享 PDF）">LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/2603.19312" target="_blank" rel="noreferrer" aria-label="arXiv 原文：LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels">arXiv ↗</a>
                 </article>
 
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2025-12-23">2025.12.23</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/2501.09064" target="_blank" rel="noreferrer">Generative Diffusion Model with Inverse Renormalization Group Flows <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="Generative Diffusion Model with Inverse Renormalization Group Flows/文献汇报_20251223_Generative diffusion model with inverse renormalization group flows.pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="Generative Diffusion Model with Inverse Renormalization Group Flows/文献汇报_20251223_Generative diffusion model with inverse renormalization group flows.pdf" target="_blank" rel="noopener" aria-label="Generative Diffusion Model with Inverse Renormalization Group Flows（分享 PDF）">Generative Diffusion Model with Inverse Renormalization Group Flows</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/2501.09064" target="_blank" rel="noreferrer" aria-label="arXiv 原文：Generative Diffusion Model with Inverse Renormalization Group Flows">arXiv ↗</a>
                 </article>
 
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2025-10-18">2025.10.18</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/2412.09677" target="_blank" rel="noreferrer">Kardar–Parisi–Zhang Scaling in Time-Crystalline Matter <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="Kardar-Parisi-Zhang Scaling in Time-Crystalline Matter/文献分享_20251018_Kardar-Parisi-Zhang Scaling in Time-Crystalline Matter.pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="Kardar-Parisi-Zhang Scaling in Time-Crystalline Matter/文献分享_20251018_Kardar-Parisi-Zhang Scaling in Time-Crystalline Matter.pdf" target="_blank" rel="noopener" aria-label="Kardar–Parisi–Zhang Scaling in Time-Crystalline Matter（分享 PDF）">Kardar–Parisi–Zhang Scaling in Time-Crystalline Matter</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/2412.09677" target="_blank" rel="noreferrer" aria-label="arXiv 原文：Kardar–Parisi–Zhang Scaling in Time-Crystalline Matter">arXiv ↗</a>
                 </article>
 
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2025-07-28">2025.07.28</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/2501.03948" target="_blank" rel="noreferrer">Kinetic Theory of Decentralized Learning for Smart Active Matter <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="Kinetic Theory of Decentralized Learning for Smart Active Matter/文献分享_20250728_Kinetic Theory of Decentralized Learning for Smart Active Matter.pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="Kinetic Theory of Decentralized Learning for Smart Active Matter/文献分享_20250728_Kinetic Theory of Decentralized Learning for Smart Active Matter.pdf" target="_blank" rel="noopener" aria-label="Kinetic Theory of Decentralized Learning for Smart Active Matter（分享 PDF）">Kinetic Theory of Decentralized Learning for Smart Active Matter</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/2501.03948" target="_blank" rel="noreferrer" aria-label="arXiv 原文：Kinetic Theory of Decentralized Learning for Smart Active Matter">arXiv ↗</a>
                 </article>
 
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2025-05-24">2025.05.24</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/2503.17064" target="_blank" rel="noreferrer">The Inconvenient Truth About Flocks <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="The Inconvenient Truth About Flocks/文献分享_20250524_inconvenient truth about flocks.pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="The Inconvenient Truth About Flocks/文献分享_20250524_inconvenient truth about flocks.pdf" target="_blank" rel="noopener" aria-label="The Inconvenient Truth About Flocks（分享 PDF）">The Inconvenient Truth About Flocks</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/2503.17064" target="_blank" rel="noreferrer" aria-label="arXiv 原文：The Inconvenient Truth About Flocks">arXiv ↗</a>
                 </article>
 
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2025-02-16">2025.02.16</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/2410.18741" target="_blank" rel="noreferrer">Giant Density Fluctuations in Locally Hyperuniform States <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="Giant Density Fluctuations in Locally Hyperuniform States/文献分享_20250216_giant density fluctuations in locally hyperuniform.pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="Giant Density Fluctuations in Locally Hyperuniform States/文献分享_20250216_giant density fluctuations in locally hyperuniform.pdf" target="_blank" rel="noopener" aria-label="Giant Density Fluctuations in Locally Hyperuniform States（分享 PDF）">Giant Density Fluctuations in Locally Hyperuniform States</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/2410.18741" target="_blank" rel="noreferrer" aria-label="arXiv 原文：Giant Density Fluctuations in Locally Hyperuniform States">arXiv ↗</a>
                 </article>
 
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2024-11-24">2024.11.24</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/2410.13377" target="_blank" rel="noreferrer">Active-Hydraulic Flows Solve the 6-Vertex Model (and Vice Versa) <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="Active-Hydraulic Flows Solve the 6-Vertex Model (and Vice Versa)/文献分享_20241124_active hydrauli flows solve the 60vertex models(and vice versa).pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="Active-Hydraulic Flows Solve the 6-Vertex Model (and Vice Versa)/文献分享_20241124_active hydrauli flows solve the 60vertex models(and vice versa).pdf" target="_blank" rel="noopener" aria-label="Active-Hydraulic Flows Solve the 6-Vertex Model (and Vice Versa)（分享 PDF）">Active-Hydraulic Flows Solve the 6-Vertex Model (and Vice Versa)</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/2410.13377" target="_blank" rel="noreferrer" aria-label="arXiv 原文：Active-Hydraulic Flows Solve the 6-Vertex Model (and Vice Versa)">arXiv ↗</a>
                 </article>
 
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2024-08-31">2024.08.31</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/2103.03861" target="_blank" rel="noreferrer">Topology-Driven Ordering of Flocking Matter <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="Topology-Driven Ordering of Flocking Matter/文献汇报_20240831_Topology-Driven Ordering of Flocking Matter.pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="Topology-Driven Ordering of Flocking Matter/文献汇报_20240831_Topology-Driven Ordering of Flocking Matter.pdf" target="_blank" rel="noopener" aria-label="Topology-Driven Ordering of Flocking Matter（分享 PDF）">Topology-Driven Ordering of Flocking Matter</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/2103.03861" target="_blank" rel="noreferrer" aria-label="arXiv 原文：Topology-Driven Ordering of Flocking Matter">arXiv ↗</a>
                 </article>
 
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2024-06-07">2024.06.07</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/2112.03979" target="_blank" rel="noreferrer">An Introduction to Motility-Induced Phase Separation <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="An Introduction to Motility-Induced Phase Separation/文献分享_20240607_An Introduction to MIPS.pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="An Introduction to Motility-Induced Phase Separation/文献分享_20240607_An Introduction to MIPS.pdf" target="_blank" rel="noopener" aria-label="An Introduction to Motility-Induced Phase Separation（分享 PDF）">An Introduction to Motility-Induced Phase Separation</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/2112.03979" target="_blank" rel="noreferrer" aria-label="arXiv 原文：An Introduction to Motility-Induced Phase Separation">arXiv ↗</a>
                 </article>
 
                 <article class="paper-row">
                     <div class="paper-meta"><time datetime="2024-01-06">2024.01.06</time></div>
-                    <div class="paper-content">
-                        <h3><a href="https://arxiv.org/abs/1511.01451" target="_blank" rel="noreferrer">The Physics of the Vicsek Model <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="The Physics of the Vicsek Model/文献分享_20240106_the physics of vicsek model.pdf" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="The Physics of the Vicsek Model/文献分享_20240106_the physics of vicsek model.pdf" target="_blank" rel="noopener" aria-label="The Physics of the Vicsek Model（分享 PDF）">The Physics of the Vicsek Model</a></h3>
+                    <a class="source-link" href="https://arxiv.org/abs/1511.01451" target="_blank" rel="noreferrer" aria-label="arXiv 原文：The Physics of the Vicsek Model">arXiv ↗</a>
                 </article>
 <!-- END GENERATED PAPERS -->
             </div>
@@ -166,5 +149,27 @@
     <!-- Cloudflare Web Analytics -->
     <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"73522e5dee9b42b0be84b4847e4dd502"}'></script>
     <!-- End Cloudflare Web Analytics -->
+    <script>
+        const filter = document.querySelector('#filter');
+        const rows = [...document.querySelectorAll('.paper-row')];
+        const records = rows.map(row => {
+            const date = row.querySelector('time').dateTime;
+            const title = row.querySelector('h3').textContent.toLowerCase();
+            return [row, [title, date, date.replaceAll('-', '.')].join(' ')];
+        });
+        function searchArchive() {
+            const words = filter.querySelector('input').value.toLowerCase().trim().split(/\s+/);
+            let count = 0;
+            for (const [row, text] of records) {
+                row.hidden = !words.every(word => text.includes(word));
+                if (!row.hidden) count++;
+            }
+            filter.querySelector('output').textContent = count + ' 篇';
+            document.querySelector('#empty').hidden = count > 0;
+        }
+        filter.hidden = false;
+        filter.addEventListener('input', searchArchive);
+        searchArchive();
+    </script>
 </body>
 </html>

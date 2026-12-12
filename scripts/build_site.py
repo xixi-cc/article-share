@@ -35,10 +35,8 @@ def main():
         day = paper['date']
         rows.append(f'''                <article class="paper-row">
                     <div class="paper-meta"><time datetime="{day}">{day.replace('-', '.')}</time></div>
-                    <div class="paper-content">
-                        <h3><a href="{url}" target="_blank" rel="noreferrer">{title} <span class="link-label">arXiv ↗</span></a></h3>
-                        <a class="slides-link" href="{slides}" target="_blank">Slides PDF ↗</a>
-                    </div>
+                    <h3><a href="{slides}" target="_blank" rel="noopener" aria-label="{title}（分享 PDF）">{title}</a></h3>
+                    <a class="source-link" href="{url}" target="_blank" rel="noreferrer" aria-label="arXiv 原文：{title}">arXiv ↗</a>
                 </article>''')
         inventory.append(f'- [{paper["title"]}]({quote(str(Path(paper["slides"]).parent), safe="")}/)')
     replace_region(ROOT / 'index.html', 'PAPERS', '\n\n'.join(rows))
